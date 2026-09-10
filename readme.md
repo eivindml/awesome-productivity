@@ -31,6 +31,8 @@
 
 ## Tools & apps
 
+- [Orkas](https://orkas.ai/?source=gh_eivindml) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
+
 ## Resources
 - [awesome-okrs](https://github.com/domenicosolazzo/awesome-okr) – An awesome list with more details about OKRs.
 - [awesome-quantified-self](https://github.com/woop/awesome-quantified-self) – An awesome list about the concept of _quantified self_.
