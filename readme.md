@@ -36,3 +36,4 @@
 - [awesome-quantified-self](https://github.com/woop/awesome-quantified-self) – An awesome list about the concept of _quantified self_.
 - [mymorningroutine.com](http://mymorningroutine.com) – Interviews with interesting people about their morning routines.
 - [thesweetsetup.com](https://thesweetsetup.com) – Detailed reviews and recommendations of the best apps for your iPhone, iPad, and Mac.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
